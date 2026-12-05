@@ -1,0 +1,9 @@
+domain:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+domain:githubcopilot.com
+domain:huggingface.co
+full:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+full:alive.github.com
+full:android.googlesource.com
+full:api.github.com
+full:github.com
+full:github.dev
